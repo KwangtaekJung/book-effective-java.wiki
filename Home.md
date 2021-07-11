@@ -2,6 +2,7 @@
 - 2020년 7월 22일
 - Joshua Bloch (역 이복연)
 - 인사이트
+- Github: https://git.io/fAm6s
 
 ## 1장 들어가기
 

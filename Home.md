@@ -3,7 +3,7 @@
 - Joshua Bloch (역 이복연)
 - 인사이트
 - Github: https://git.io/fAm6s
-- 참고: 백기선 님의 이펙티브 자바 강의(http://bit.ly/2Lu4BGi)
+- 백기선 님의 이펙티브 자바 강의: http://bit.ly/2Lu4BGi
 
 ## 1장 들어가기
 
